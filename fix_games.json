@@ -762,9 +762,9 @@
       "files": [
         {
           "part": 1,
-          "filename": "cd_des.rar",
-          "gdrive_id": "1H__d8mIRt6-pPmHVzCMoNVG1SZJqNl1f",
-          "gdrive_url": "https://drive.google.com/uc?export=download&id=1H__d8mIRt6-pPmHVzCMoNVG1SZJqNl1f"
+          "filename": "CR_D.rar",
+          "gdrive_id": "1et-7NhHn4n2KF1QU5ec1dKh2zBRhEgjK",
+          "gdrive_url": "https://drive.google.com/uc?export=download&id=1et-7NhHn4n2KF1QU5ec1dKh2zBRhEgjK"
         }
       ]
     },
@@ -3210,29 +3210,9 @@
         }
       ]
     },
-    {
-      "appid": 4080220,
-      "title": "EA SPORTS FC™ 27",
-      "publisher": "Electronic Arts",
-      "category": "ea",
-      "poster": "https://shared.steamstatic.com/store_item_assets/steam/apps/4080220/81210d536b70c14e4cf9725f3f03d82bf64e5e25/library_capsule.jpg?t=1790973254",
-      "password": "nexaplay",
-      "premium": true,
-      "aktivasi_offline": true,
-      "use_shortcut": true,
-      "exe_hint": "FC27.exe",
-      "files": [
-        {
-          "part": 1,
-          "filename": "es_27.rar",
-          "gdrive_id": "1dJfsRfPtTGA_yGozg5JFSNmNVXvSX3HR",
-          "gdrive_url": "https://drive.google.com/uc?export=download&id=1dJfsRfPtTGA_yGozg5JFSNmNVXvSX3HR"
-        }
-      ]
-    },
      {
       "appid": 4080220,
-      "title": "EA SPORTS FC™ 27",
+      "title": "EA SPORTS FC 27",
       "publisher": "Electronic Arts",
       "category": "ea",
       "poster": "https://shared.steamstatic.com/store_item_assets/steam/apps/4080220/81210d536b70c14e4cf9725f3f03d82bf64e5e25/library_capsule.jpg?t=1790973254",
