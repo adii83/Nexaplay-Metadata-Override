@@ -2737,7 +2737,7 @@
       "publisher": "Electronic Arts",
       "category": "ea",
       "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1222690/library_600x900_2x.jpg",
-      "password": "gamehub",
+      "password": "nexaplay",
       "premium": true,
       "use_shortcut": true,
       "exe_hint": "DragonAgeInquisition.exe",
@@ -2745,8 +2745,8 @@
         {
           "part": 1,
           "filename": "dr_i.rar",
-          "gdrive_id": "1JEJe2YPctanKVPabmi9we2LfupbniPcP",
-          "gdrive_url": "https://drive.google.com/uc?export=download&id=1JEJe2YPctanKVPabmi9we2LfupbniPcP"
+          "gdrive_id": "1sV670Ua2VJuw5WD1S91sfQAqThxRK4Uq",
+          "gdrive_url": "https://drive.google.com/uc?export=download&id=1sV670Ua2VJuw5WD1S91sfQAqThxRK4Uq"
         }
       ]
     },
