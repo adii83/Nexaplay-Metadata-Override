@@ -17,6 +17,40 @@
         }
       ]
     },
+     {
+      "appid": 4115450,
+      "title": "Phantom Blade Zero",
+      "publisher": "S-GAME Publishing",
+      "category": "other",
+      "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4115450/471e77854910665c03eb9a53ad06f2ac12903acd/library_capsule.jpg?t=1793261976",
+      "password": "nexaplay",
+      "premium": true,
+      "files": [
+        {
+          "part": 1,
+          "filename": "pb_0.rar",
+          "gdrive_id": "1Yr6d9KaR9Vz3muyAZ5FcHfcJOKCD8Las",
+          "gdrive_url": "https://drive.google.com/uc?export=download&id=1Yr6d9KaR9Vz3muyAZ5FcHfcJOKCD8Las"
+        }
+      ]
+    },
+    {
+      "appid": 4078430,
+      "title": "STAR WARS: Galactic Racer™",
+      "publisher": "Secret Mode",
+      "category": "other",
+      "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4078430/16514821db6559e75c9067285fee5dd198492aee/library_capsule.jpg?t=1791388584",
+      "password": "nexaplay",
+      "premium": true,
+      "files": [
+        {
+          "part": 1,
+          "filename": "sw_gr.rar",
+          "gdrive_id": "1dZMivNuIqDF9mF2_s4nsoBKg0ZlsoGYr",
+          "gdrive_url": "https://drive.google.com/uc?export=download&id=1dZMivNuIqDF9mF2_s4nsoBKg0ZlsoGYr"
+        }
+      ]
+    },
     {
       "appid": 1426210,
       "title": "It Takes Two",
@@ -336,14 +370,14 @@
       "publisher": "Ubisoft",
       "category": "ubisoft",
       "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3035570/library_600x900_2x.jpg",
-      "password": "adi83geel",
+      "password": "nexaplay",
       "premium": true,
       "files": [
         {
           "part": 1,
-          "filename": "ac_mir.rar",
-          "gdrive_id": "1nrIR5Bey462YNJDvjcAcDSQOyjy5iVhS",
-          "gdrive_url": "https://drive.google.com/uc?export=download&id=1nrIR5Bey462YNJDvjcAcDSQOyjy5iVhS"
+          "filename": "ac_mirage.rar",
+          "gdrive_id": "1h4BiADQFivcblu5kysfIjkZ1W2TMUmXA",
+          "gdrive_url": "https://drive.google.com/uc?export=download&id=1h4BiADQFivcblu5kysfIjkZ1W2TMUmXA"
         }
       ]
     },
@@ -578,20 +612,14 @@
       "publisher": "Ubisoft",
       "category": "ubisoft",
       "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2208920/library_600x900_2x.jpg",
-      "password": "adi83geel",
+      "password": "nexaplay",
       "premium": true,
       "files": [
         {
           "part": 1,
-          "filename": "ac_vall.part1.rar",
-          "gdrive_id": "1_EesRdUc19PTi1RgknYIb-loBdj1urmk",
-          "gdrive_url": "https://drive.google.com/uc?export=download&id=1_EesRdUc19PTi1RgknYIb-loBdj1urmk"
-        },
-        {
-          "part": 2,
-          "filename": "ac_vall.part2.rar",
-          "gdrive_id": "1m-M7xqzNMP9Pw5HQUK3fucRBeZbxdrSr",
-          "gdrive_url": "https://drive.google.com/uc?export=download&id=1m-M7xqzNMP9Pw5HQUK3fucRBeZbxdrSr"
+          "filename": "ac_val.rar",
+          "gdrive_id": "12s73dhKLo_8TdOH-bucBvvMytbnCADXG",
+          "gdrive_url": "https://drive.google.com/uc?export=download&id=12s73dhKLo_8TdOH-bucBvvMytbnCADXG"
         }
       ]
     },
