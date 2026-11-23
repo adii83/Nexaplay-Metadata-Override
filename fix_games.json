@@ -1,6 +1,6 @@
 {
   "games": [
-        {
+    {
       "appid": 2638890,
       "title": "Onimusha: Way of the Sword",
       "publisher": "CAPCOM Co., Ltd.",
@@ -17,7 +17,7 @@
         }
       ]
     },
-     {
+    {
       "appid": 4115450,
       "title": "Phantom Blade Zero",
       "publisher": "S-GAME Publishing",
@@ -25,6 +25,8 @@
       "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4115450/471e77854910665c03eb9a53ad06f2ac12903acd/library_capsule.jpg?t=1793261976",
       "password": "nexaplay",
       "premium": true,
+      "use_shortcut": true,
+      "exe_hint": "platform/steam/PBZ.exe",
       "files": [
         {
           "part": 1,
@@ -3238,7 +3240,7 @@
         }
       ]
     },
-     {
+    {
       "appid": 4080220,
       "title": "EA SPORTS FC 27",
       "publisher": "Electronic Arts",
