@@ -7,6 +7,14 @@
   },
   
 
+  "1466860": {
+    "catalog": {
+      "protection": false,
+      "has_denuvo": false,
+      "requires_third_party": false
+    }
+  },
+
   "2638890": {
     "catalog": {
       "price_normalized": 910000,

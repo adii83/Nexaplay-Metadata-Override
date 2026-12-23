@@ -1244,25 +1244,6 @@
       ]
     },
     {
-      "appid": 1985810,
-      "title": "Call of Duty®: Black Ops Cold War",
-      "publisher": "Activision",
-      "category": "other",
-      "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1985810/library_600x900_2x.jpg",
-      "password": "adi83geel",
-      "premium": true,
-      "use_shortcut": true,
-      "exe_hint": "BlackOpsColdWar.exe",
-      "files": [
-        {
-          "part": 1,
-          "filename": "co_war.rar",
-          "gdrive_id": "1RXuZn3sHfCyq4SbLdmX7H6YbQXVfBGCF",
-          "gdrive_url": "https://drive.google.com/uc?export=download&id=1RXuZn3sHfCyq4SbLdmX7H6YbQXVfBGCF"
-        }
-      ]
-    },
-    {
       "appid": 10180,
       "title": "Call of Duty®: Modern Warfare® 2 (2009)",
       "publisher": "Activision",
@@ -1914,23 +1895,6 @@
       ]
     },
     {
-      "appid": 648350,
-      "title": "Jurassic World Evolution",
-      "publisher": "Frontier Developments",
-      "category": "denuvo",
-      "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/648350/library_600x900_2x.jpg ",
-      "password": "adi83geel",
-      "premium": true,
-      "files": [
-        {
-          "part": 1,
-          "filename": "jur_wr_ev.rar",
-          "gdrive_id": "1SAM3N2_oKzQh-occ6Ed0QIXmY0KRGmMg",
-          "gdrive_url": "https://drive.google.com/uc?export=download&id=1SAM3N2_oKzQh-occ6Ed0QIXmY0KRGmMg"
-        }
-      ]
-    },
-    {
       "appid": 1225590,
       "title": "Sea of Solitude",
       "publisher": "Electronic Arts",
@@ -2501,23 +2465,6 @@
       ]
     },
     {
-      "appid": 488790,
-      "title": "South Park™: The Fractured But Whole™",
-      "publisher": "Ubisoft",
-      "category": "ubisoft",
-      "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/488790/library_600x900_2x.jpg",
-      "password": "adi83geel",
-      "premium": true,
-      "files": [
-        {
-          "part": 1,
-          "filename": "sp_who.rar",
-          "gdrive_id": "1AeySujALi-IrfL515WjXCkT7vF2Ks5Go",
-          "gdrive_url": "https://drive.google.com/uc?export=download&id=1AeySujALi-IrfL515WjXCkT7vF2Ks5Go"
-        }
-      ]
-    },
-    {
       "appid": 1237950,
       "title": "STAR WARS™ Battlefront™ II",
       "publisher": "Electronic Arts",
@@ -3066,23 +3013,6 @@
           "filename": "tw_edi.rar",
           "gdrive_id": "1Kmn6i10D0RaO8ivxzq2NizxLd-uGOFH0",
           "gdrive_url": "https://drive.google.com/uc?export=download&id=1Kmn6i10D0RaO8ivxzq2NizxLd-uGOFH0"
-        }
-      ]
-    },
-    {
-      "appid": 1466860,
-      "title": "Age of Empires IV: Anniversary Edition",
-      "publisher": "Xbox Game Studios",
-      "category": "other",
-      "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1466860/library_600x900_2x.jpg",
-      "password": "gamehub",
-      "premium": true,
-      "files": [
-        {
-          "part": 1,
-          "filename": "ao_edi.rar",
-          "gdrive_id": "1GRo_acq_Vd4WxBatiPHzkxEVjYHFImCO",
-          "gdrive_url": "https://drive.google.com/uc?export=download&id=1GRo_acq_Vd4WxBatiPHzkxEVjYHFImCO"
         }
       ]
     },
