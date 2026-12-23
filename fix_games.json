@@ -121,7 +121,6 @@
         }
       ]
     },
-
     {
       "appid": 2668510,
       "title": "Red Dead Redemption",
@@ -510,7 +509,6 @@
         }
       ]
     },
-
     {
       "appid": 2933620,
       "title": "Call of Duty: Black Ops 6",
@@ -798,7 +796,6 @@
         }
       ]
     },
-
     {
       "appid": 368500,
       "title": "Assassin's Creed® Syndicate",
@@ -839,16 +836,16 @@
       "publisher": "Electronic Arts",
       "category": "ea",
       "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1238810/library_600x900_2x.jpg",
-      "password": "adi83geel",
+      "password": "nexaplay",
       "premium": true,
       "use_shortcut": true,
       "exe_hint": "bfv.exe",
       "files": [
         {
           "part": 1,
-          "filename": "bv_v.rar",
-          "gdrive_id": "1RzKUDixUcPRIBdW_b8uDiLP-EWcWIWvy",
-          "gdrive_url": "https://drive.google.com/uc?export=download&id=1RzKUDixUcPRIBdW_b8uDiLP-EWcWIWvy"
+          "filename": "1238810_ba_v.rar",
+          "gdrive_id": "1zt9j416AtXrBpKkyZE9ZevMBwT2TlvUl",
+          "gdrive_url": "https://drive.google.com/uc?export=download&id=1zt9j416AtXrBpKkyZE9ZevMBwT2TlvUl"
         }
       ]
     },
@@ -1181,7 +1178,6 @@
         }
       ]
     },
-
     {
       "appid": 934700,
       "title": "Dead Island 2",
@@ -1301,7 +1297,7 @@
       ]
     },
     {
-      "appid": "1313860",
+      "appid": 1313860,
       "title": "EA Sports FIFA 21",
       "publisher": "Electronic Arts",
       "category": "ea",
@@ -1354,7 +1350,7 @@
       ]
     },
     {
-      "appid": "33440",
+      "appid": 33440,
       "title": "Driver San Francisco",
       "publisher": "Ubisoft",
       "category": "ubisoft",
@@ -1508,7 +1504,6 @@
         }
       ]
     },
-
     {
       "appid": 203140,
       "title": "Hitman: Absolution™",
@@ -1740,13 +1735,12 @@
       "files": [
         {
           "part": 1,
-          "filename": "p4_gol.rar",
-          "gdrive_id": "1TwUO6XThWNgkmYTugOBJjGM0XkRaqhb6",
-          "gdrive_url": "https://drive.google.com/uc?export=download&id=1TwUO6XThWNgkmYTugOBJjGM0XkRaqhb6"
+          "filename": "1113000_pe_4_go.rar",
+          "gdrive_id": "1Z7k5GwwF0KPf0OZQdYnW7gkStnnXLQHO",
+          "gdrive_url": "https://drive.google.com/uc?export=download&id=1Z7k5GwwF0KPf0OZQdYnW7gkStnnXLQHO"
         }
       ]
     },
-
     {
       "appid": 225540,
       "title": "Just Cause™ 3",
@@ -1816,7 +1810,7 @@
       ]
     },
     {
-      "appid": "446560",
+      "appid": 446560,
       "title": "Just Dance 2017",
       "publisher": "Ubisoft",
       "category": "ubisoft",
@@ -2043,7 +2037,7 @@
       ]
     },
     {
-      "appid": "255480",
+      "appid": 255480,
       "title": "NBA 2K14",
       "publisher": "2K Games",
       "category": "other",
@@ -2536,9 +2530,9 @@
       "files": [
         {
           "part": 1,
-          "filename": "sb_2.rar",
-          "gdrive_id": "1eI0dlfmoSFhptZIG2SL8Oi-OC161TX4_",
-          "gdrive_url": "https://drive.google.com/uc?export=download&id=1eI0dlfmoSFhptZIG2SL8Oi-OC161TX4_"
+          "filename": "1237950_st_wa_ba_ii.rar",
+          "gdrive_id": "1EF9QmzI12h7qZ27U0OsBAZdjZR1MzdeS",
+          "gdrive_url": "https://drive.google.com/uc?export=download&id=1EF9QmzI12h7qZ27U0OsBAZdjZR1MzdeS"
         }
       ]
     },
@@ -2597,7 +2591,6 @@
         }
       ]
     },
-
     {
       "appid": 1774580,
       "title": "STAR WARS Jedi: Survivor™",
@@ -3059,7 +3052,6 @@
         }
       ]
     },
-
     {
       "appid": 214950,
       "title": "Total War: ROME II - Emperor Edition",
@@ -3342,9 +3334,9 @@
       "files": [
         {
           "part": 1,
-          "filename": "ridersre.rar",
-          "gdrive_id": "1wPOVHFPPUCdY_WMvqoffufNP1Me3qxwC",
-          "gdrive_url": "https://drive.google.com/uc?export=download&id=1wPOVHFPPUCdY_WMvqoffufNP1Me3qxwC"
+          "filename": "2290180_ri_re.rar",
+          "gdrive_id": "14ge-ULBmFjms2ugRumo3zEbu30BTDWRj",
+          "gdrive_url": "https://drive.google.com/uc?export=download&id=14ge-ULBmFjms2ugRumo3zEbu30BTDWRj"
         }
       ]
     },
@@ -3522,6 +3514,179 @@
           "filename": "borderlands4.rar",
           "gdrive_id": "17Qo2ygdeZVWRicFWi_Ypp45CQMeKYgn-",
           "gdrive_url": "https://drive.google.com/uc?export=download&id=17Qo2ygdeZVWRicFWi_Ypp45CQMeKYgn-"
+        }
+      ]
+    },
+    {
+      "appid": 3468650,
+      "title": "Cricket 26 - The Official Game of the Ashes",
+      "publisher": "Nacon",
+      "category": "other",
+      "poster": "https://shared.steamstatic.com/store_item_assets/steam/apps/3468650/a0a0e8bd57ff492637f49973f310838306c59315/library_capsule_2x.jpg?t=1783998755",
+      "password": "nexaplay",
+      "premium": true,
+      "files": [
+        {
+          "part": 1,
+          "filename": "3468650_cr_26_of_ga_as.rar",
+          "gdrive_id": "1Dmy9cHN7R8Qj7qxRIyD_8WDZeBrNk1dC",
+          "gdrive_url": "https://drive.google.com/uc?export=download&id=1Dmy9cHN7R8Qj7qxRIyD_8WDZeBrNk1dC"
+        }
+      ]
+    },
+    {
+      "appid": 1761390,
+      "title": "Hatsune Miku: Project DIVA Mega Mix+",
+      "publisher": "SEGA",
+      "category": "denuvo",
+      "poster": "https://shared.steamstatic.com/store_item_assets/steam/apps/1761390/library_600x900_2x.jpg?t=1763684613",
+      "password": "nexaplay",
+      "premium": true,
+      "files": [
+        {
+          "part": 1,
+          "filename": "1761390_ha_mi_pr_di_me_mix.rar",
+          "gdrive_id": "1qgHxvX47RmzdOsGIxqr3e32nqjKA89pZ",
+          "gdrive_url": "https://drive.google.com/uc?export=download&id=1qgHxvX47RmzdOsGIxqr3e32nqjKA89pZ"
+        }
+      ]
+    },
+    {
+      "appid": 770240,
+      "title": "PRO EVOLUTION SOCCER 2019",
+      "publisher": "Konami Digital Entertainment",
+      "category": "denuvo",
+      "poster": "https://shared.steamstatic.com/store_item_assets/steam/apps/770240/library_600x900_2x.jpg?t=1575564805",
+      "password": "nexaplay",
+      "premium": true,
+      "files": [
+        {
+          "part": 1,
+          "filename": "770240_pro_ev_so_2019.rar",
+          "gdrive_id": "1-DQiVPjdQLtYtYbbugiQDlRfujCLYMx1",
+          "gdrive_url": "https://drive.google.com/uc?export=download&id=1-DQiVPjdQLtYtYbbugiQDlRfujCLYMx1"
+        }
+      ]
+    },
+    {
+      "appid": 592580,
+      "title": "PRO EVOLUTION SOCCER 2018",
+      "publisher": "Konami Digital Entertainment",
+      "category": "denuvo",
+      "poster": "https://shared.steamstatic.com/store_item_assets/steam/apps/592580/library_600x900_2x.jpg?t=1543425596",
+      "password": "nexaplay",
+      "premium": true,
+      "use_shortcut": true,
+      "exe_hint": "PES2018.exe",
+      "files": [
+        {
+          "part": 1,
+          "filename": "592580_pro_ev_so_2018.rar",
+          "gdrive_id": "1sAnu9iNu4JrT-CxmlKhb0tRxikPnCCjG",
+          "gdrive_url": "https://drive.google.com/uc?export=download&id=1sAnu9iNu4JrT-CxmlKhb0tRxikPnCCjG"
+        }
+      ]
+    },
+    {
+      "appid": 456610,
+      "title": "Pro Evolution Soccer 2017",
+      "publisher": "Konami Digital Entertainment",
+      "category": "denuvo",
+      "poster": "https://cdn2.steamgriddb.com/grid/ca7f048d0b4a63103e1f1ebc8f71fc14.jpg",
+      "password": "nexaplay",
+      "premium": true,
+      "files": [
+        {
+          "part": 1,
+          "filename": "456610_pro_ev_so_2017.rar",
+          "gdrive_id": "16_5jd4RSsKn1If2V1WNWOWysVBSfngME",
+          "gdrive_url": "https://drive.google.com/uc?export=download&id=16_5jd4RSsKn1If2V1WNWOWysVBSfngME"
+        }
+      ]
+    },
+    {
+      "appid": 3259780,
+      "title": "FINAL FANTASY RESONANCE",
+      "publisher": "Square Enix",
+      "category": "denuvo",
+      "poster": "https://shared.steamstatic.com/store_item_assets/steam/apps/3259780/21d8a7c692803448c79426fc88910d8658a058a8/library_capsule_2x.jpg?t=1796385715",
+      "password": "nexaplay",
+      "premium": true,
+      "files": [
+        {
+          "part": 1,
+          "filename": "3259780_fi_fa_re.part1.rar",
+          "gdrive_id": "1fCGbq6nS00jA2HlxAWOa0Gzi-2H-cziI",
+          "gdrive_url": "https://drive.google.com/uc?export=download&id=1fCGbq6nS00jA2HlxAWOa0Gzi-2H-cziI"
+        },
+        {
+          "part": 2,
+          "filename": "3259780_fi_fa_re.part2.rar",
+          "gdrive_id": "1Y6o7s7nsjR8TjwC7xFxAoJUwa5d8ETZP",
+          "gdrive_url": "https://drive.google.com/uc?export=download&id=1Y6o7s7nsjR8TjwC7xFxAoJUwa5d8ETZP"
+        }
+      ]
+    },
+    {
+      "appid": 2679460,
+      "title": "Metaphor: ReFantazio",
+      "publisher": "SEGA",
+      "category": "denuvo",
+      "poster": "https://shared.steamstatic.com/store_item_assets/steam/apps/2679460/library_600x900_2x.jpg?t=1764776325",
+      "password": "nexaplay",
+      "premium": true,
+      "files": [
+        {
+          "part": 1,
+          "filename": "2679460_me_re.rar",
+          "gdrive_id": "1UcIz7VXCP3PM6CvLiz-o8vZnH4nTVp1F",
+          "gdrive_url": "https://drive.google.com/uc?export=download&id=1UcIz7VXCP3PM6CvLiz-o8vZnH4nTVp1F"
+        }
+      ]
+    },
+    {
+      "appid": 2288340,
+      "title": "ACE COMBAT 8: WINGS OF THEVE",
+      "publisher": "Bandai Namco Entertainment Inc.",
+      "category": "denuvo",
+      "poster": "https://shared.steamstatic.com/store_item_assets/steam/apps/2288340/a1fb5685d2c140309d5549af1ddc725a7114d889/library_capsule_2x.jpg?t=1797845772",
+      "password": "nexaplay",
+      "premium": true,
+      "files": [
+        {
+          "part": 1,
+          "filename": "2288340_ace_co_8_wi_th.part1.rar",
+          "gdrive_id": "1opqiMIAfuKmC-6aUsnGEcvXz1xZP7JHX",
+          "gdrive_url": "https://drive.google.com/uc?export=download&id=1opqiMIAfuKmC-6aUsnGEcvXz1xZP7JHX"
+        },
+        {
+          "part": 2,
+          "filename": "2288340_ace_co_8_wi_th.part2.rar",
+          "gdrive_id": "1P_P-0j2MgK9EAdKIprCtUWwkyUlmIUxC",
+          "gdrive_url": "https://drive.google.com/uc?export=download&id=1P_P-0j2MgK9EAdKIprCtUWwkyUlmIUxC"
+        }
+      ]
+    },
+    {
+      "appid": 1259970,
+      "title": "eFootball PES 2021 SEASON UPDATE",
+      "publisher": "Konami Digital Entertainment",
+      "category": "denuvo",
+      "poster": "https://shared.steamstatic.com/store_item_assets/steam/apps/1259970/library_600x900_2x.jpg",
+      "password": "nexaplay",
+      "premium": true,
+      "files": [
+        {
+          "part": 1,
+          "filename": "1259970_ef_pes_2021_se_up.part1.rar",
+          "gdrive_id": "17cQRQdqx6g6gkCto0JaRfkbsO0zyq5lv",
+          "gdrive_url": "https://drive.google.com/uc?export=download&id=17cQRQdqx6g6gkCto0JaRfkbsO0zyq5lv"
+        },
+        {
+          "part": 2,
+          "filename": "1259970_ef_pes_2021_se_up.part2.rar",
+          "gdrive_id": "1AUu_fM8g0Cz2O0weMtZKuBahvPssMm6J",
+          "gdrive_url": "https://drive.google.com/uc?export=download&id=1AUu_fM8g0Cz2O0weMtZKuBahvPssMm6J"
         }
       ]
     }
