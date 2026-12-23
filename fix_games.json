@@ -3000,23 +3000,6 @@
       ]
     },
     {
-      "appid": 214950,
-      "title": "Total War: ROME II - Emperor Edition",
-      "publisher": "SEGA",
-      "category": "other",
-      "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/214950/library_600x900_2x.jpg",
-      "password": "gamehub",
-      "premium": true,
-      "files": [
-        {
-          "part": 1,
-          "filename": "tw_edi.rar",
-          "gdrive_id": "1Kmn6i10D0RaO8ivxzq2NizxLd-uGOFH0",
-          "gdrive_url": "https://drive.google.com/uc?export=download&id=1Kmn6i10D0RaO8ivxzq2NizxLd-uGOFH0"
-        }
-      ]
-    },
-    {
       "appid": 3159330,
       "title": "Assassin's Creed Shadows",
       "publisher": "Ubisoft",
